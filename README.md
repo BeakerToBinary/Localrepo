@@ -1,0 +1,2 @@
+# Localrepo
+HOW TO ADD A LOCAL FILE TO GITHUB
